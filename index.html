@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Погода</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Погода</h1>
+    <form id="weather-form">
+      <input
+        type="text"
+        id="city-input"
+        placeholder="Введите город (например, Москва)"
+        required
+      />
+      <button type="submit">Показать</button>
+    </form>
+
+    <div id="weather-info" class="weather-info hidden">
+      <h2 id="city-name">Город</h2>
+      <p class="temp" id="temperature">— °C</p>
+      <p id="description">Описание погоды</p>
+      <p id="error" class="error hidden"></p>
+    </div>
+  </div>
+  <script src="script.js" defer></script>
+</body>
+</html>
